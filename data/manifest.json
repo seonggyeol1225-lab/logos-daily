@@ -1,0 +1,31 @@
+{
+  "updatedAt": "2026-12-13T03:45:00Z",
+  "totalCount": 40,
+  "months": [
+    {
+      "month": "2026-12",
+      "file": "data/2026-12.json",
+      "count": 32
+    },
+    {
+      "month": "2026-11",
+      "file": "data/2026-11.json",
+      "count": 5
+    },
+    {
+      "month": "2026-10",
+      "file": "data/2026-10.json",
+      "count": 1
+    },
+    {
+      "month": "2026-09",
+      "file": "data/2026-09.json",
+      "count": 1
+    },
+    {
+      "month": "2026-02",
+      "file": "data/2026-02.json",
+      "count": 1
+    }
+  ]
+}
