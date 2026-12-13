@@ -1,31 +1,36 @@
 {
-  "updatedAt": "2026-12-13T04:04:06Z",
-  "totalCount": 216,
+  "updatedAt": "2026-12-13T21:53:07Z",
+  "totalCount": 322,
   "months": [
     {
       "month": "2026-12",
       "file": "data/2026-12.json",
-      "count": 173
+      "count": 247
     },
     {
       "month": "2026-11",
       "file": "data/2026-11.json",
-      "count": 20
+      "count": 35
     },
     {
       "month": "2026-10",
       "file": "data/2026-10.json",
-      "count": 9
+      "count": 12
     },
     {
       "month": "2026-09",
       "file": "data/2026-09.json",
-      "count": 4
+      "count": 13
+    },
+    {
+      "month": "2026-08",
+      "file": "data/2026-08.json",
+      "count": 1
     },
     {
       "month": "2026-05",
       "file": "data/2026-05.json",
-      "count": 1
+      "count": 3
     },
     {
       "month": "2026-02",
@@ -50,7 +55,7 @@
     {
       "month": "2024-03",
       "file": "data/2024-03.json",
-      "count": 1
+      "count": 3
     }
   ]
 }
