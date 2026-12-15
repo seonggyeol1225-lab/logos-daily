@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-15T08:27:39Z",
-  "totalCount": 450,
+  "updatedAt": "2026-12-15T22:02:03Z",
+  "totalCount": 509,
   "months": [
     {
       "month": "2026-12",
       "file": "data/2026-12.json",
-      "count": 353
+      "count": 398
     },
     {
       "month": "2026-11",
       "file": "data/2026-11.json",
-      "count": 37
+      "count": 43
     },
     {
       "month": "2026-10",
@@ -25,7 +25,12 @@
     {
       "month": "2026-08",
       "file": "data/2026-08.json",
-      "count": 10
+      "count": 17
+    },
+    {
+      "month": "2026-07",
+      "file": "data/2026-07.json",
+      "count": 1
     },
     {
       "month": "2026-05",
