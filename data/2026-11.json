@@ -433,7 +433,7 @@
   },
   {
     "id": "auto-2026-11-28-101389",
-    "titleKo": "Review Unto Others: Care and Academic Peer Review",
+    "titleKo": "다른 사람에 대한 검토: 관리 및 학문적 동료 검토",
     "titleEn": "Review Unto Others: Care and Academic Peer Review",
     "category": "정치신학",
     "track": "신학",
@@ -448,12 +448,12 @@
     "hot": true,
     "hotScore": 90,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://politicaltheology.com/review-unto-others-care-and-academic-peer-review/",
-    "summaryKo": "What kind of care does peer review require? Source",
+    "summaryKo": "동료 검토에는 어떤 종류의 관리가 필요합니까? 원천",
     "bodyKo": [
-      "What kind of care does peer review require? Source",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "동료 검토에는 어떤 종류의 관리가 필요합니까? 원천",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "What kind of care does peer review require? Source",
     "terms": []
@@ -489,6 +489,60 @@
         "desc": "하나님의 거절처럼 보이는 침묵 앞에서도 그분의 자비로운 성품을 신뢰하며 끝까지 매달리는 성경적 기도 태도"
       }
     ]
+  },
+  {
+    "id": "auto-2026-11-27-362587",
+    "titleKo": "남자와 여자: 리젠시 임무의 파트너",
+    "titleEn": "Man and Woman: Partners in the Regency Mandate",
+    "category": "조직신학",
+    "track": "신학",
+    "region": "글로벌",
+    "chinaChurch": false,
+    "politicalTheology": false,
+    "worldChurch": false,
+    "source": "The Gospel Coalition",
+    "author": "Julia B. Higgins",
+    "date": "2026-11-27",
+    "readTime": "4분",
+    "hot": false,
+    "hotScore": 80,
+    "isLive": true,
+    "translationType": "매일 자동 번역",
+    "url": "https://www.thegospelcoalition.org/article/man-woman-regency-mandate/",
+    "summaryKo": "예수님은 하나님의 형상을 잘 나타내려고 노력하는 모든 인간에 대한 정의이시며, 그렇지 않을 경우에는 충분한 구원자이십니다.",
+    "bodyKo": [
+      "예수님은 하나님의 형상을 잘 나타내려고 노력하는 모든 인간에 대한 정의이시며, 그렇지 않을 경우에는 충분한 구원자이십니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+    ],
+    "originalExcerpt": "Jesus is the definition for all human beings as they seek to image God well and is the sufficient Savior when they don’t.",
+    "terms": []
+  },
+  {
+    "id": "auto-2026-11-27-374517",
+    "titleKo": "'Grand Theft Auto'를 구입하면 좋은 삶을 살 수 있습니까?",
+    "titleEn": "Will Buying ‘Grand Theft Auto’ Get You the Good Life?",
+    "category": "조직신학",
+    "track": "신학",
+    "region": "글로벌",
+    "chinaChurch": false,
+    "politicalTheology": false,
+    "worldChurch": false,
+    "source": "The Gospel Coalition",
+    "author": "Austin Gravley",
+    "date": "2026-11-27",
+    "readTime": "4분",
+    "hot": false,
+    "hotScore": 80,
+    "isLive": true,
+    "translationType": "매일 자동 번역",
+    "url": "https://www.thegospelcoalition.org/article/grand-theft-auto-good-life/",
+    "summaryKo": "지난 주 출시된 'Grand Theft Auto VI'는 아마도 올해 가장 큰 문화적 순간이었을 것입니다. 하지만 바이스 시티에 종교와 회개의 여지가 있을까요?",
+    "bodyKo": [
+      "지난 주 출시된 'Grand Theft Auto VI'는 아마도 올해 가장 큰 문화적 순간이었을 것입니다. 하지만 바이스 시티에 종교와 회개의 여지가 있을까요?",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+    ],
+    "originalExcerpt": "Last week’s release of ‘Grand Theft Auto VI’ was perhaps the biggest cultural moment of the year. But is there room for religion and repentance in Vice City?",
+    "terms": []
   },
   {
     "id": "auto-2026-11-27-783678",
@@ -626,8 +680,116 @@
     "terms": []
   },
   {
+    "id": "auto-2026-11-26-566814",
+    "titleKo": "중국 파송 선교사, 12년 전 초등학생 강제추행·학대 혐의로 기소",
+    "titleEn": "중국 파송 선교사, 12년 전 초등학생 강제추행·학대 혐의로 기소",
+    "category": "공공신학·윤리",
+    "track": "신학",
+    "region": "한국",
+    "chinaChurch": true,
+    "politicalTheology": false,
+    "worldChurch": true,
+    "source": "뉴스앤조이",
+    "author": "안디도",
+    "date": "2026-11-26",
+    "readTime": "4분",
+    "hot": false,
+    "hotScore": 80,
+    "isLive": true,
+    "translationType": "한국 원문 자동 수집",
+    "url": "https://www.newsnjoy.or.kr/news/articleView.html?idxno=400934",
+    "summaryKo": "[뉴스앤조이-안디도 기자] 중국에서 활동하는 김 아무개 선교사가 2014년 10살이었던 아동을 강제추행하게 하고 폭행한 혐의로 재판에 넘겨졌다. 김 선교사를 파송한 ㄱ교회는 해당 사건을 전혀 모르고 있었다며 선교 지원을 중단했다고 밝혔다.부산지방공소청은 10월 12일 김 선교사를 성폭력범죄의 처벌 등에 관한 특례법(13세 미만 미성년자 강제추행)과 아동복지법 위반 혐의로 기소했다. 공소청은 김 선교사가 2013년 3월부터 2018년 5월 사이 중국 하북성 연교시에서 한 사설 교육기관을 운영했다고 봤다. 그러던 중 2014년 1월부터",
+    "bodyKo": [
+      "[뉴스앤조이-안디도 기자] 중국에서 활동하는 김 아무개 선교사가 2014년 10살이었던 아동을 강제추행하게 하고 폭행한 혐의로 재판에 넘겨졌다. 김 선교사를 파송한 ㄱ교회는 해당 사건을 전혀 모르고 있었다며 선교 지원을 중단했다고 밝혔다.부산지방공소청은 10월 12일 김 선교사를 성폭력범죄의 처벌 등에 관한 특례법(13세 미만 미성년자 강제추행)과 아동복지법 위반 혐의로 기소했다. 공소청은 김 선교사가 2013년 3월부터 2018년 5월 사이 중국 하북성 연교시에서 한 사설 교육기관을 운영했다고 봤다. 그러던 중 2014년 1월부터",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+    ],
+    "originalExcerpt": "[뉴스앤조이-안디도 기자] 중국에서 활동하는 김 아무개 선교사가 2014년 10살이었던 아동을 강제추행하게 하고 폭행한 혐의로 재판에 넘겨졌다. 김 선교사를 파송한 ㄱ교회는 해당 사건을 전혀 모르고 있었다며 선교 지원을 중단했다고 밝혔다.부산지방공소청은 10월 12일 김 선교사를 성폭력범죄의 처벌 등에 관한 특례법(13세 미만 미성년자 강제추행)과 아동복지법 위반 혐의로 기소했다. 공소청은 김 선교사가 2013년 3월부터 2018년 5월 사이 중국 하북성 연교시에서 한 사설 교육기관을 운영했다고 봤다. 그러던 중 2014년 1월부터",
+    "terms": []
+  },
+  {
+    "id": "auto-2026-11-26-945648",
+    "titleKo": "겁쟁이인 나를 '사자'라 부르는 사람을 만났다",
+    "titleEn": "겁쟁이인 나를 '사자'라 부르는 사람을 만났다",
+    "category": "공공신학·윤리",
+    "track": "신학",
+    "region": "한국",
+    "chinaChurch": false,
+    "politicalTheology": false,
+    "worldChurch": false,
+    "source": "뉴스앤조이",
+    "author": "나선진",
+    "date": "2026-11-26",
+    "readTime": "4분",
+    "hot": true,
+    "hotScore": 90,
+    "isLive": true,
+    "translationType": "한국 원문 자동 수집",
+    "url": "https://www.newsnjoy.or.kr/news/articleView.html?idxno=400935",
+    "summaryKo": "배낭여행자의 뒤늦은 고백록 (편집자주)만 15세에 홀로 인도로 떠나 50여 개 나라를 여행한 나선진 씨가 길 위에서 만난 사람과 풍경을 연재합니다. 목사의 아들이기도 한 그는 여행을 통해 그리스도인으로 사는 것이 무엇인지 고민했습니다. 그 고민의 과정을 정화·조명·합일의 흐름을 따라 12편으로 기록했습니다. 연재는 매월 넷째 주 목요일 발행합니다. 길 위에서 첫날, 피레네산맥을 넘고 도착한 론세스바예스. 모두가 피곤해 빨리 씻고 싶었을 텐데, 넉살 좋게 농담을 건네며 자리를 양보하던 네덜란드에서 온 유리안(Jurjen) 형을 처음",
+    "bodyKo": [
+      "배낭여행자의 뒤늦은 고백록 (편집자주)만 15세에 홀로 인도로 떠나 50여 개 나라를 여행한 나선진 씨가 길 위에서 만난 사람과 풍경을 연재합니다. 목사의 아들이기도 한 그는 여행을 통해 그리스도인으로 사는 것이 무엇인지 고민했습니다. 그 고민의 과정을 정화·조명·합일의 흐름을 따라 12편으로 기록했습니다. 연재는 매월 넷째 주 목요일 발행합니다. 길 위에서 첫날, 피레네산맥을 넘고 도착한 론세스바예스. 모두가 피곤해 빨리 씻고 싶었을 텐데, 넉살 좋게 농담을 건네며 자리를 양보하던 네덜란드에서 온 유리안(Jurjen) 형을 처음",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+    ],
+    "originalExcerpt": "배낭여행자의 뒤늦은 고백록 (편집자주)만 15세에 홀로 인도로 떠나 50여 개 나라를 여행한 나선진 씨가 길 위에서 만난 사람과 풍경을 연재합니다. 목사의 아들이기도 한 그는 여행을 통해 그리스도인으로 사는 것이 무엇인지 고민했습니다. 그 고민의 과정을 정화·조명·합일의 흐름을 따라 12편으로 기록했습니다. 연재는 매월 넷째 주 목요일 발행합니다. 길 위에서 첫날, 피레네산맥을 넘고 도착한 론세스바예스. 모두가 피곤해 빨리 씻고 싶었을 텐데, 넉살 좋게 농담을 건네며 자리를 양보하던 네덜란드에서 온 유리안(Jurjen) 형을 처음",
+    "terms": []
+  },
+  {
+    "id": "auto-2026-11-26-283434",
+    "titleKo": "진정한 풍요를 찾을 수 있는 곳",
+    "titleEn": "Where to Find True Abundance",
+    "category": "조직신학",
+    "track": "신학",
+    "region": "글로벌",
+    "chinaChurch": false,
+    "politicalTheology": false,
+    "worldChurch": false,
+    "source": "The Gospel Coalition",
+    "author": "Daylan Woodall",
+    "date": "2026-11-26",
+    "readTime": "4분",
+    "hot": false,
+    "hotScore": 80,
+    "isLive": true,
+    "translationType": "매일 자동 번역",
+    "url": "https://www.thegospelcoalition.org/article/find-true-abundance/",
+    "summaryKo": "욥은 하나님께서 자신에게 주신 것이 없어져도 붙들어 주실 수 있으며, 하나님께서는 자신의 소중한 사랑을 빼앗지 않고도 귀중한 선물을 가져가실 수 있다는 것을 배웠습니다.",
+    "bodyKo": [
+      "욥은 하나님께서 자신에게 주신 것이 없어져도 붙들어 주실 수 있으며, 하나님께서는 자신의 소중한 사랑을 빼앗지 않고도 귀중한 선물을 가져가실 수 있다는 것을 배웠습니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+    ],
+    "originalExcerpt": "Job learns God can sustain even when what he’s given is gone, that God can take away precious gifts without taking his precious love.",
+    "terms": []
+  },
+  {
+    "id": "auto-2026-11-26-247780",
+    "titleKo": "People Pleasing (Ruth Chou Simons와 함께)",
+    "titleEn": "People Pleasing (with Ruth Chou Simons)",
+    "category": "조직신학",
+    "track": "신학",
+    "region": "글로벌",
+    "chinaChurch": false,
+    "politicalTheology": false,
+    "worldChurch": false,
+    "source": "The Gospel Coalition",
+    "author": "Courtney Doctor, Melissa Kruger, Ruth Chou Simons",
+    "date": "2026-11-26",
+    "readTime": "4분",
+    "hot": false,
+    "hotScore": 80,
+    "isLive": true,
+    "translationType": "매일 자동 번역",
+    "url": "https://www.thegospelcoalition.org/podcasts/deep-dish/people-pleasing/",
+    "summaryKo": "멜리사와 코트니는 죄 많은 사람들을 기쁘게 하는 경향을 인식하고 저항하는 방법과 우리가 하는 모든 일에서 주님을 기쁘시게 하는 방법을 추구하는 방법에 대해 Ruth Chou Simons와 이야기합니다.",
+    "bodyKo": [
+      "멜리사와 코트니는 죄 많은 사람들을 기쁘게 하는 경향을 인식하고 저항하는 방법과 우리가 하는 모든 일에서 주님을 기쁘시게 하는 방법을 추구하는 방법에 대해 Ruth Chou Simons와 이야기합니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+    ],
+    "originalExcerpt": "Melissa and Courtney talk with Ruth Chou Simons about how to recognize and resist sinful people-pleasing tendencies and how to pursue pleasing the Lord in whatever we do.",
+    "terms": []
+  },
+  {
     "id": "auto-2026-11-26-433095",
-    "titleKo": "‘Broken promises’: Anglicans reflect on UN Climate Conference (COP31)",
+    "titleKo": "'깨진 약속': 성공회, UN 기후 회의(COP31)에 대해 반성",
     "titleEn": "‘Broken promises’: Anglicans reflect on UN Climate Conference (COP31)",
     "category": "세계교회 뉴스",
     "track": "신학",
@@ -642,12 +804,12 @@
     "hot": true,
     "hotScore": 90,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://www.anglicannews.org/news/2026/11/%e2%80%98broken-promises%e2%80%99-anglicans-reflect-on-un-climate-conference-(cop31).aspx",
-    "summaryKo": "In this feature, Anglicans reflect on the events of COP31 in Antalya and look to the future of climate justice.",
+    "summaryKo": "이 특집에서는 성공회 신자들이 안탈리아에서 열린 COP31 사건을 되돌아보고 기후 정의의 미래를 바라봅니다.",
     "bodyKo": [
-      "In this feature, Anglicans reflect on the events of COP31 in Antalya and look to the future of climate justice.",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "이 특집에서는 성공회 신자들이 안탈리아에서 열린 COP31 사건을 되돌아보고 기후 정의의 미래를 바라봅니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "In this feature, Anglicans reflect on the events of COP31 in Antalya and look to the future of climate justice.",
     "terms": []
@@ -688,8 +850,35 @@
     "worldChurch": true
   },
   {
+    "id": "auto-2026-11-25-109789",
+    "titleKo": "크리스마스는 피곤한 헤드라인에 좋은 소식이다",
+    "titleEn": "Christmas Is Good News for the Headline Weary",
+    "category": "성서신학",
+    "track": "성서학",
+    "region": "글로벌",
+    "chinaChurch": false,
+    "politicalTheology": false,
+    "worldChurch": false,
+    "source": "The Gospel Coalition",
+    "author": "Sarah Eekhoff Zylstra",
+    "date": "2026-11-25",
+    "readTime": "4분",
+    "hot": false,
+    "hotScore": 80,
+    "isLive": true,
+    "translationType": "매일 자동 번역",
+    "url": "https://www.thegospelcoalition.org/article/christmas-good-news-weary/",
+    "summaryKo": "복음보다 더 좋은 소식은 없습니다. 하나님께서 그분의 아들을 보내어 우리 죄를 위해 십자가에 죽으시고 우리가 그분과 화해할 수 있는 길을 열어 주셨다는 메시지입니다.",
+    "bodyKo": [
+      "복음보다 더 좋은 소식은 없습니다. 하나님께서 그분의 아들을 보내어 우리 죄를 위해 십자가에 죽으시고 우리가 그분과 화해할 수 있는 길을 열어 주셨다는 메시지입니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+    ],
+    "originalExcerpt": "There’s no better news than the gospel—the message that God sent his Son to die on a cross for our sins and open a way for us to be reconciled to him.",
+    "terms": []
+  },
+  {
     "id": "auto-2026-11-25-614992",
-    "titleKo": "16 Days of Activism to End Violence Against Women calls for justice and protection for survivors",
+    "titleKo": "여성 폭력 종식을 위한 16일간의 활동, 정의와 생존자 보호 촉구",
     "titleEn": "16 Days of Activism to End Violence Against Women calls for justice and protection for survivors",
     "category": "세계교회 뉴스",
     "track": "신학",
@@ -704,12 +893,12 @@
     "hot": false,
     "hotScore": 80,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://www.anglicannews.org/news/2026/11/16-days-of-activism-to-end-violence-against-women-calls-for-justice-and-protection-for-survivors.aspx",
-    "summaryKo": "The 16 Days of Activism against Gender-Based Violence begins on 25 November, the International Day for the Elimination of Violence against Women.",
+    "summaryKo": "16일간의 젠더 기반 폭력 반대 활동은 세계 여성폭력 추방의 날인 11월 25일부터 시작됩니다.",
     "bodyKo": [
-      "The 16 Days of Activism against Gender-Based Violence begins on 25 November, the International Day for the Elimination of Violence against Women.",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "16일간의 젠더 기반 폭력 반대 활동은 세계 여성폭력 추방의 날인 11월 25일부터 시작됩니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "The 16 Days of Activism against Gender-Based Violence begins on 25 November, the International Day for the Elimination of Violence against Women.",
     "terms": []
@@ -743,7 +932,7 @@
   },
   {
     "id": "auto-2026-11-24-890202",
-    "titleKo": "Anglicans, gender justice and the work of the International Anglican Women’s Network",
+    "titleKo": "성공회, 성 정의 및 국제 성공회 여성 네트워크의 활동",
     "titleEn": "Anglicans, gender justice and the work of the International Anglican Women’s Network",
     "category": "세계교회 뉴스",
     "track": "신학",
@@ -758,19 +947,19 @@
     "hot": false,
     "hotScore": 80,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://www.anglicannews.org/news/2026/11/anglicans,-gender-justice-and-the-work-of-the-international-anglican-women%e2%80%99s-network.aspx",
-    "summaryKo": "Every year, Anglicans across the Communion encourage engagement with the 16 Days of Activism against Gender-Based Violence.",
+    "summaryKo": "매년, 성찬식 전체의 성공회 신자들은 성 기반 폭력에 반대하는 16일간의 활동에 참여할 것을 권장합니다.",
     "bodyKo": [
-      "Every year, Anglicans across the Communion encourage engagement with the 16 Days of Activism against Gender-Based Violence.",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "매년, 성찬식 전체의 성공회 신자들은 성 기반 폭력에 반대하는 16일간의 활동에 참여할 것을 권장합니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "Every year, Anglicans across the Communion encourage engagement with the 16 Days of Activism against Gender-Based Violence.",
     "terms": []
   },
   {
     "id": "auto-2026-11-24-878051",
-    "titleKo": "The Rt Revd Elizabeth (Libby) Berman becomes the first woman bishop of Hawai’i",
+    "titleKo": "Rt Revd Elizabeth (Libby) Berman이 하와이 최초의 여성 주교가 되었습니다.",
     "titleEn": "The Rt Revd Elizabeth (Libby) Berman becomes the first woman bishop of Hawai’i",
     "category": "세계교회 뉴스",
     "track": "신학",
@@ -785,19 +974,19 @@
     "hot": false,
     "hotScore": 80,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://www.anglicannews.org/news/2026/11/the-rt-revd-elizabeth-(libby)-berman-becomes-the-first-woman-bishop-of-hawai%e2%80%99i.aspx",
-    "summaryKo": "The Rt Revd Elizabeth (Libby) Berman has been consecrated as the sixth bishop of the Diocese of Hawaii - the first woman to hold the role.",
+    "summaryKo": "엘리자베스(리비) 버만(Elizabeth (Libby) Berman) 신부가 하와이 교구의 제6대 주교로 축성되었습니다. 이는 그 역할을 맡은 최초의 여성입니다.",
     "bodyKo": [
-      "The Rt Revd Elizabeth (Libby) Berman has been consecrated as the sixth bishop of the Diocese of Hawaii - the first woman to hold the role.",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "엘리자베스(리비) 버만(Elizabeth (Libby) Berman) 신부가 하와이 교구의 제6대 주교로 축성되었습니다. 이는 그 역할을 맡은 최초의 여성입니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "The Rt Revd Elizabeth (Libby) Berman has been consecrated as the sixth bishop of the Diocese of Hawaii - the first woman to hold the role.",
     "terms": []
   },
   {
     "id": "auto-2026-11-24-341278",
-    "titleKo": "An interview with Helen Van Koevering: Why is gender justice important for the Anglican Communion?",
+    "titleKo": "헬렌 반 코에버링(Helen Van Koevering)과의 인터뷰: 성공회 공동체에 성 정의가 중요한 이유는 무엇입니까?",
     "titleEn": "An interview with Helen Van Koevering: Why is gender justice important for the Anglican Communion?",
     "category": "세계교회 뉴스",
     "track": "신학",
@@ -812,19 +1001,19 @@
     "hot": false,
     "hotScore": 80,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://www.anglicannews.org/news/2026/11/an-interview-with-helen-van-koevering-why-is-gender-justice-important-for-the-anglican-communion.aspx",
-    "summaryKo": "During the annual 16 Days of Activism against Gender-Based Violence, people around the world are uniting to tackle violence against women and girls.",
+    "summaryKo": "매년 16일 동안 젠더 기반 폭력 반대 활동을 펼치는 동안 전 세계 사람들은 여성과 소녀에 대한 폭력에 맞서기 위해 단결합니다.",
     "bodyKo": [
-      "During the annual 16 Days of Activism against Gender-Based Violence, people around the world are uniting to tackle violence against women and girls.",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "매년 16일 동안 젠더 기반 폭력 반대 활동을 펼치는 동안 전 세계 사람들은 여성과 소녀에 대한 폭력에 맞서기 위해 단결합니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "During the annual 16 Days of Activism against Gender-Based Violence, people around the world are uniting to tackle violence against women and girls.",
     "terms": []
   },
   {
     "id": "auto-2026-11-23-29209",
-    "titleKo": "Diocese of Goma in the Democratic Republic of Congo marks 10-year anniversary",
+    "titleKo": "콩고민주공화국 고마 교구가 창립 10주년을 맞았습니다.",
     "titleEn": "Diocese of Goma in the Democratic Republic of Congo marks 10-year anniversary",
     "category": "세계교회 뉴스",
     "track": "신학",
@@ -839,19 +1028,19 @@
     "hot": false,
     "hotScore": 80,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://www.anglicannews.org/news/2026/11/diocese-of-goma-in-the-democratic-republic-of-congo-marks-10-year-anniversary.aspx",
-    "summaryKo": "The Diocese of Goma in the Province de L'Eglise Anglicane Du Congo marked its tenth anniversary on the weekend of 20-22 November.",
+    "summaryKo": "콩고 성공회의 고마 교구가 11월 20-22일 주말에 창립 10주년을 맞았습니다.",
     "bodyKo": [
-      "The Diocese of Goma in the Province de L'Eglise Anglicane Du Congo marked its tenth anniversary on the weekend of 20-22 November.",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "콩고 성공회의 고마 교구가 11월 20-22일 주말에 창립 10주년을 맞았습니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "The Diocese of Goma in the Province de L'Eglise Anglicane Du Congo marked its tenth anniversary on the weekend of 20-22 November.",
     "terms": []
   },
   {
     "id": "auto-2026-11-19-967646",
-    "titleKo": "Updated Anglican Cycle of Prayer launched by the Anglican Communion Office",
+    "titleKo": "성공회 친교 사무실에서 시작한 업데이트된 성공회 기도 주기",
     "titleEn": "Updated Anglican Cycle of Prayer launched by the Anglican Communion Office",
     "category": "세계교회 뉴스",
     "track": "신학",
@@ -866,12 +1055,12 @@
     "hot": false,
     "hotScore": 80,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://www.anglicannews.org/news/2026/11/updated-anglican-cycle-of-prayer-launched-by-the-anglican-communion-office.aspx",
-    "summaryKo": "The Anglican Communion Office has launched an updated and fresh approach to the Anglican Cycle of Prayer, with dates listing up to 2030.",
+    "summaryKo": "성공회 친교 사무소는 성공회 기도 주기에 대한 업데이트되고 새로운 접근 방식을 시작했으며 날짜는 2030년까지 나열됩니다.",
     "bodyKo": [
-      "The Anglican Communion Office has launched an updated and fresh approach to the Anglican Cycle of Prayer, with dates listing up to 2030.",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "성공회 친교 사무소는 성공회 기도 주기에 대한 업데이트되고 새로운 접근 방식을 시작했으며 날짜는 2030년까지 나열됩니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "The Anglican Communion Office has launched an updated and fresh approach to the Anglican Cycle of Prayer, with dates listing up to 2030.",
     "terms": []
@@ -905,7 +1094,7 @@
   },
   {
     "id": "auto-2026-11-17-41159",
-    "titleKo": "His Majesty King Charles III inaugurates General Synod of the Church of England",
+    "titleKo": "찰스 3세 국왕이 영국 국교회 총회를 개막하다",
     "titleEn": "His Majesty King Charles III inaugurates General Synod of the Church of England",
     "category": "세계교회 뉴스",
     "track": "신학",
@@ -920,12 +1109,12 @@
     "hot": false,
     "hotScore": 80,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://www.anglicannews.org/news/2026/11/his-majesty-king-charles-iii-inaugurates-general-synod-of-the-church-of-england.aspx",
-    "summaryKo": "His Majesty King Charles III has inaugurated the newly elected General Synod of the Church of England.",
+    "summaryKo": "찰스 3세 국왕이 새로 선출된 영국 국교회 총회를 출범시켰습니다.",
     "bodyKo": [
-      "His Majesty King Charles III has inaugurated the newly elected General Synod of the Church of England.",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "찰스 3세 국왕이 새로 선출된 영국 국교회 총회를 출범시켰습니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "His Majesty King Charles III has inaugurated the newly elected General Synod of the Church of England.",
     "terms": []
@@ -966,7 +1155,7 @@
   },
   {
     "id": "auto-2026-11-16-873776",
-    "titleKo": "The primate and dioceses in the Anglican Church of Canada mark 50 years of women’s ordination",
+    "titleKo": "캐나다 성공회 영장류와 교구가 여성 서품 50주년을 기념합니다.",
     "titleEn": "The primate and dioceses in the Anglican Church of Canada mark 50 years of women’s ordination",
     "category": "세계교회 뉴스",
     "track": "신학",
@@ -981,12 +1170,12 @@
     "hot": true,
     "hotScore": 90,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://www.anglicannews.org/news/2026/11/the-primate-and-dioceses-in-the-anglican-church-of-canada-mark-50-years-of-women%e2%80%99s-ordination.aspx",
-    "summaryKo": "The Anglican Church of Canada is celebrating the fiftieth anniversary of the ordination of women in the province.",
+    "summaryKo": "캐나다 성공회는 이 지역 여성 서품 50주년을 기념하고 있습니다.",
     "bodyKo": [
-      "The Anglican Church of Canada is celebrating the fiftieth anniversary of the ordination of women in the province.",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "캐나다 성공회는 이 지역 여성 서품 50주년을 기념하고 있습니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "The Anglican Church of Canada is celebrating the fiftieth anniversary of the ordination of women in the province.",
     "terms": []
@@ -1074,7 +1263,7 @@
   },
   {
     "id": "auto-2026-11-12-2100",
-    "titleKo": "Church of the Province of West Africa holds Safe Church Conference",
+    "titleKo": "서아프리카지방교회, 안전한 교회 컨퍼런스 개최",
     "titleEn": "Church of the Province of West Africa holds Safe Church Conference",
     "category": "세계교회 뉴스",
     "track": "신학",
@@ -1089,19 +1278,19 @@
     "hot": false,
     "hotScore": 80,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://www.anglicannews.org/news/2026/11/church-of-the-province-of-west-africa-holds-safe-church-conference.aspx",
-    "summaryKo": "The Church of the Province of West Africa recently held a Safe Church Conference between 7 and 8 November in the Diocese of Asante-Mampong.",
+    "summaryKo": "서아프리카 관구 교회는 최근 11월 7일부터 8일까지 아산테-맘퐁 교구에서 안전한 교회 회의를 개최했습니다.",
     "bodyKo": [
-      "The Church of the Province of West Africa recently held a Safe Church Conference between 7 and 8 November in the Diocese of Asante-Mampong.",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "서아프리카 관구 교회는 최근 11월 7일부터 8일까지 아산테-맘퐁 교구에서 안전한 교회 회의를 개최했습니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "The Church of the Province of West Africa recently held a Safe Church Conference between 7 and 8 November in the Diocese of Asante-Mampong.",
     "terms": []
   },
   {
     "id": "auto-2026-11-12-583322",
-    "titleKo": "The Importance of the Gathering for Our Discipleship",
+    "titleKo": "우리 제자도를 위한 모임의 중요성",
     "titleEn": "The Importance of the Gathering for Our Discipleship",
     "category": "목회·선교",
     "track": "신학",
@@ -1116,12 +1305,12 @@
     "hot": true,
     "hotScore": 90,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://www.9marks.org/article/the-importance-of-the-gathering-for-our-discipleship/?utm_source=rss&utm_medium=rss&utm_campaign=the-importance-of-the-gathering-for-our-discipleship",
-    "summaryKo": "The gathered church, then, isn’t just important at the start of the Christian life; it remains essential to our ongoing discipleship. Week by week, our earthly gatherings reflect the heavenly reality we’re being prepared for. The post The Importance of the Gathering for Our Discipleship appeared first on 9Marks .",
+    "summaryKo": "그러므로 모인 교회는 그리스도인의 삶이 시작될 때만 중요한 것이 아닙니다. 그것은 우리의 지속적인 제자도에 여전히 필수적입니다. 매주 우리의 지상 모임은 우리가 준비하고 있는 하늘의 현실을 반영합니다. 제자도를 위한 모임의 중요성이라는 글이 9Marks에 처음 게재되었습니다.",
     "bodyKo": [
-      "The gathered church, then, isn’t just important at the start of the Christian life; it remains essential to our ongoing discipleship. Week by week, our earthly gatherings reflect the heavenly reality we’re being prepared for. The post The Importance of the Gathering for Our Discipleship appeared first on 9Marks .",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "그러므로 모인 교회는 그리스도인의 삶이 시작될 때만 중요한 것이 아닙니다. 그것은 우리의 지속적인 제자도에 여전히 필수적입니다. 매주 우리의 지상 모임은 우리가 준비하고 있는 하늘의 현실을 반영합니다. 제자도를 위한 모임의 중요성이라는 글이 9Marks에 처음 게재되었습니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "The gathered church, then, isn’t just important at the start of the Christian life; it remains essential to our ongoing discipleship. Week by week, our earthly gatherings reflect the heavenly reality we’re being prepared for. The post The Importance of the Gathering for Our Discipleship appeared first on 9Marks .",
     "terms": []
@@ -1161,7 +1350,7 @@
   },
   {
     "id": "auto-2026-11-11-641258",
-    "titleKo": "The Revealer Podcast Episode 75: Christian Dominion over the United States",
+    "titleKo": "Revealer 팟캐스트 에피소드 75: 미국에 대한 기독교 지배",
     "titleEn": "The Revealer Podcast Episode 75: Christian Dominion over the United States",
     "category": "정치신학",
     "track": "신학",
@@ -1176,19 +1365,19 @@
     "hot": false,
     "hotScore": 80,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://therevealer.org/the-revealer-podcast-episode-75-christian-dominion-over-the-united-states/",
-    "summaryKo": "The Christian congregations and communities that believe they have a mandate for political authority",
+    "summaryKo": "정치적 권위에 대한 권한이 있다고 믿는 기독교 회중과 공동체",
     "bodyKo": [
-      "The Christian congregations and communities that believe they have a mandate for political authority",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "정치적 권위에 대한 권한이 있다고 믿는 기독교 회중과 공동체",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "The Christian congregations and communities that believe they have a mandate for political authority",
     "terms": []
   },
   {
     "id": "auto-2026-11-10-622980",
-    "titleKo": "Don’t Forget the Great Commission When You Counsel",
+    "titleKo": "권고할 때 지상 명령을 잊지 마십시오",
     "titleEn": "Don’t Forget the Great Commission When You Counsel",
     "category": "목회·선교",
     "track": "신학",
@@ -1203,12 +1392,12 @@
     "hot": false,
     "hotScore": 80,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://www.9marks.org/article/dont-forget-the-great-commission-when-you-counsel/?utm_source=rss&utm_medium=rss&utm_campaign=dont-forget-the-great-commission-when-you-counsel",
-    "summaryKo": "The Great Commission, then, is for fearful, doubting, weak, disbelieving disciples, who need to be reminded of Jesus’s power and authority. The post Don’t Forget the Great Commission When You Counsel appeared first on 9Marks .",
+    "summaryKo": "그렇다면 대위임령은 두려워하고, 의심하고, 약하고, 믿지 않는 제자들에게 주어진 것입니다. 그들에게는 예수님의 능력과 권위를 상기시켜야 합니다. 9Marks에서는 조언할 때 대명령을 잊지 마십시오라는 게시물이 처음으로 게재되었습니다.",
     "bodyKo": [
-      "The Great Commission, then, is for fearful, doubting, weak, disbelieving disciples, who need to be reminded of Jesus’s power and authority. The post Don’t Forget the Great Commission When You Counsel appeared first on 9Marks .",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "그렇다면 대위임령은 두려워하고, 의심하고, 약하고, 믿지 않는 제자들에게 주어진 것입니다. 그들에게는 예수님의 능력과 권위를 상기시켜야 합니다. 9Marks에서는 조언할 때 대명령을 잊지 마십시오라는 게시물이 처음으로 게재되었습니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "The Great Commission, then, is for fearful, doubting, weak, disbelieving disciples, who need to be reminded of Jesus’s power and authority. The post Don’t Forget the Great Commission When You Counsel appeared first on 9Marks .",
     "terms": []
@@ -1276,7 +1465,7 @@
   },
   {
     "id": "auto-2026-11-06-1351",
-    "titleKo": "Salvation Makes You Part of a Family: The Corporate Component of Conversion",
+    "titleKo": "구원은 당신을 가족의 일원으로 만듭니다: 회심의 기업적 요소",
     "titleEn": "Salvation Makes You Part of a Family: The Corporate Component of Conversion",
     "category": "목회·선교",
     "track": "신학",
@@ -1291,19 +1480,19 @@
     "hot": false,
     "hotScore": 80,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://www.9marks.org/article/salvation-makes-you-part-of-a-family-the-corporate-component-of-conversion/?utm_source=rss&utm_medium=rss&utm_campaign=salvation-makes-you-part-of-a-family-the-corporate-component-of-conversion",
-    "summaryKo": "Our corporate unity in Christ is not just an implication of conversion; it’s part of the very thing. Being reconciled to God’s people is distinct from but inseparable from being reconciled to God. The post Salvation Makes You Part of a Family: The Corporate Component of Conversion appeared first on 9Marks .",
+    "summaryKo": "그리스도 안에서의 우리의 단체적 연합은 단지 회심을 의미하는 것이 아닙니다. 그것은 바로 그 일부입니다. 하나님의 백성과 화해하는 것은 하나님과 화해하는 것과 구별되지만 분리될 수 없습니다. 구원이 당신을 가족의 일원으로 만듭니다: 전환의 기업 구성 요소가 9Marks에 처음 등장했습니다.",
     "bodyKo": [
-      "Our corporate unity in Christ is not just an implication of conversion; it’s part of the very thing. Being reconciled to God’s people is distinct from but inseparable from being reconciled to God. The post Salvation Makes You Part of a Family: The Corporate Component of Conversion appeared first on 9Marks .",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "그리스도 안에서의 우리의 단체적 연합은 단지 회심을 의미하는 것이 아닙니다. 그것은 바로 그 일부입니다. 하나님의 백성과 화해하는 것은 하나님과 화해하는 것과 구별되지만 분리될 수 없습니다. 구원이 당신을 가족의 일원으로 만듭니다: 전환의 기업 구성 요소가 9Marks에 처음 등장했습니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "Our corporate unity in Christ is not just an implication of conversion; it’s part of the very thing. Being reconciled to God’s people is distinct from but inseparable from being reconciled to God. The post Salvation Makes You Part of a Family: The Corporate Component of Conversion appeared first on 9Marks .",
     "terms": []
   },
   {
     "id": "auto-2026-11-04-175532",
-    "titleKo": "Help for Beginners and Seasoned Preachers: A Review of David Jackman’s From Text to Teaching",
+    "titleKo": "초보자와 노련한 설교자를 위한 도움말: 데이비드 잭맨의 텍스트에서 교육까지 검토",
     "titleEn": "Help for Beginners and Seasoned Preachers: A Review of David Jackman’s From Text to Teaching",
     "category": "성서신학",
     "track": "성서학",
@@ -1318,12 +1507,12 @@
     "hot": false,
     "hotScore": 80,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://www.9marks.org/review/help-for-beginners-and-seasoned-preachers/?utm_source=rss&utm_medium=rss&utm_campaign=help-for-beginners-and-seasoned-preachers",
-    "summaryKo": "Seeing preaching as a science helps us understand that there are tools we can apply to do the work better. Seeing it as an art reminds us that the work requires us to pay attention to the beauty of Bible proclamation. The post Help for Beginners and Seasoned Preachers: A Review of David Jackman’s From Text to Teaching appeared first on 9Marks .",
+    "summaryKo": "설교를 과학으로 보는 것은 우리가 일을 더 잘 수행하기 위해 적용할 수 있는 도구가 있다는 것을 이해하는 데 도움이 됩니다. 그것을 예술로 보는 것은 우리가 그 작품을 통해 성경 선포의 아름다움에 주의를 기울여야 한다는 점을 상기시켜 줍니다. 초보자와 숙련된 설교자를 위한 도움말: David Jackman의 From Text to Teaching에 대한 리뷰가 9Marks에 처음 게재되었습니다.",
     "bodyKo": [
-      "Seeing preaching as a science helps us understand that there are tools we can apply to do the work better. Seeing it as an art reminds us that the work requires us to pay attention to the beauty of Bible proclamation. The post Help for Beginners and Seasoned Preachers: A Review of David Jackman’s From Text to Teaching appeared first on 9Marks .",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "설교를 과학으로 보는 것은 우리가 일을 더 잘 수행하기 위해 적용할 수 있는 도구가 있다는 것을 이해하는 데 도움이 됩니다. 그것을 예술로 보는 것은 우리가 그 작품을 통해 성경 선포의 아름다움에 주의를 기울여야 한다는 점을 상기시켜 줍니다. 초보자와 숙련된 설교자를 위한 도움말: David Jackman의 From Text to Teaching에 대한 리뷰가 9Marks에 처음 게재되었습니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "Seeing preaching as a science helps us understand that there are tools we can apply to do the work better. Seeing it as an art reminds us that the work requires us to pay attention to the beauty of Bible proclamation. The post Help for Beginners and Seasoned Preachers: A Review of David Jackman’s From Text to Teaching appeared first on 9Marks .",
     "terms": []
@@ -1357,7 +1546,7 @@
   },
   {
     "id": "auto-2026-11-02-815548",
-    "titleKo": "Discerning Between Godly and Worldly Grief",
+    "titleKo": "경건한 슬픔과 세상적인 슬픔을 분별함",
     "titleEn": "Discerning Between Godly and Worldly Grief",
     "category": "목회·선교",
     "track": "신학",
@@ -1372,12 +1561,12 @@
     "hot": false,
     "hotScore": 80,
     "isLive": true,
-    "translationType": "원문 수집",
+    "translationType": "매일 자동 번역",
     "url": "https://www.9marks.org/article/discerning-between-godly-and-worldly-grief/?utm_source=rss&utm_medium=rss&utm_campaign=discerning-between-godly-and-worldly-grief",
-    "summaryKo": "Godly grief leads to mourning over sin, not simply its consequences. The post Discerning Between Godly and Worldly Grief appeared first on 9Marks .",
+    "summaryKo": "경건한 슬픔은 단순히 죄의 결과가 아니라 죄에 대한 애통으로 이어집니다. 경건한 슬픔과 세상적인 슬픔을 분별하는 게시물이 9Marks에 처음 나타났습니다.",
     "bodyKo": [
-      "Godly grief leads to mourning over sin, not simply its consequences. The post Discerning Between Godly and Worldly Grief appeared first on 9Marks .",
-      "이 아티클은 매일 자동 실행되는 로고스 데일리 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
+      "경건한 슬픔은 단순히 죄의 결과가 아니라 죄에 대한 애통으로 이어집니다. 경건한 슬픔과 세상적인 슬픔을 분별하는 게시물이 9Marks에 처음 나타났습니다.",
+      "이 아티클은 매일 자동 실행되는 월별 영구 아카이브에 보관되었으며, 하단 '원문 매체에서 보기' 링크에서 전체 원문을 확인하실 수 있습니다."
     ],
     "originalExcerpt": "Godly grief leads to mourning over sin, not simply its consequences. The post Discerning Between Godly and Worldly Grief appeared first on 9Marks .",
     "terms": []
