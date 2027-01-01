@@ -1,11 +1,16 @@
 {
-  "updatedAt": "2026-12-31T21:27:53Z",
-  "totalCount": 1070,
+  "updatedAt": "2027-01-01T21:25:19Z",
+  "totalCount": 1088,
   "months": [
+    {
+      "month": "2027-01",
+      "file": "data/2027-01.json",
+      "count": 17
+    },
     {
       "month": "2026-12",
       "file": "data/2026-12.json",
-      "count": 932
+      "count": 933
     },
     {
       "month": "2026-11",
